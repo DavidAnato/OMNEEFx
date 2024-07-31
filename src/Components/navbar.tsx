@@ -55,8 +55,8 @@ const Navbar: React.FC = () => {
                   </a>
                 </li>
                 <li>
-                  <a href="/telegram" className="">
-                    Notre Telegram Gratuit
+                  <a href="#trading-success" className="">
+                    Accéder à notre télégramme gratuit
                   </a>
                 </li>
               </ul>
@@ -81,8 +81,8 @@ const Navbar: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="/telegram" className="">
-                  Notre Telegram Gratuit
+                <a href="#trading-success" className="">
+                  Accéder à notre télégramme gratuit
                 </a>
               </li>
             </ul>
