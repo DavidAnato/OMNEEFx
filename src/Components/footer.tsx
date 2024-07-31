@@ -55,15 +55,9 @@ const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="#" className="text-white">
+                <a href="#tarifs" className="text-white">
                   <i className="fas fa-caret-right text-yellow-400"></i> Nos
                   Tarifs
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-white">
-                  <i className="fas fa-caret-right text-yellow-400"></i> Nos
-                  Cours
                 </a>
               </li>
             </ul>
