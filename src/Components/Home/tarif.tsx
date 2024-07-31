@@ -1,10 +1,21 @@
-import React from "react";
+import React, { useState } from "react";
 import platinumIcon from "../../assets/images/icones/platinum-icon.png";
 import goldIcon from "../../assets/images/icones/gold-icon.png";
 import silverIcon from "../../assets/images/icones/silver-icon.png";
 import bulletPoint from "../../assets/images/icones/puce2.png";
+import { Modal } from "react-responsive-modal";
+import "react-responsive-modal/styles.css";
+import { Platinum } from "./Tarifs/Platinum";
+import { Gold } from "./Tarifs/Gold";
+import { Silver } from "./Tarifs/Silver";
 
 const Tarif: React.FC = () => {
+  const [open, setOpen] = useState(false);
+  const [modalType, setModalType] = useState("");
+
+  const onOpenModal = () => setOpen(true);
+  const onCloseModal = () => setOpen(false);
+
   return (
     <div className="bg-gray-100 py-16" id="tarifs">
       <div className="mx-auto container">
@@ -109,7 +120,13 @@ const Tarif: React.FC = () => {
                   </span>
                 </li>
                 <div className="text-center mt-3">
-                  <button className="btn btn-sm btn-outline btn-primary rounded-lg px-12">
+                  <button
+                    onClick={() => {
+                      onOpenModal();
+                      setModalType("platinum");
+                    }}
+                    className="btn btn-sm btn-outline btn-primary rounded-lg px-12"
+                  >
                     Lire plus
                   </button>
                 </div>
@@ -214,7 +231,13 @@ const Tarif: React.FC = () => {
                   </span>
                 </li>
                 <div className="text-center mt-3">
-                  <button className="btn btn-sm btn-outline btn-white rounded-lg px-12">
+                  <button
+                    onClick={() => {
+                      onOpenModal();
+                      setModalType("gold");
+                    }}
+                    className="btn btn-sm btn-outline btn-white rounded-lg px-12"
+                  >
                     Lire plus
                   </button>
                 </div>
@@ -312,7 +335,13 @@ const Tarif: React.FC = () => {
                   </span>
                 </li>
                 <div className="text-center mt-3">
-                  <button className="btn btn-sm btn-outline btn-primary rounded-lg px-12">
+                  <button
+                    onClick={() => {
+                      onOpenModal();
+                      setModalType("silver");
+                    }}
+                    className="btn btn-sm btn-outline btn-primary rounded-lg px-12"
+                  >
                     Lire plus
                   </button>
                 </div>
@@ -327,6 +356,13 @@ const Tarif: React.FC = () => {
           </div>
         </div>
       </div>
+      <Modal open={open} onClose={onCloseModal} center>
+        <div className="w-full px-1">
+          {modalType === "platinum" && <Platinum />}
+          {modalType === "silver" && <Silver />}
+          {modalType === "gold" && <Gold />}
+        </div>
+      </Modal>
     </div>
   );
 };
