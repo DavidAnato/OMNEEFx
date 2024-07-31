@@ -86,14 +86,6 @@ const Navbar: React.FC = () => {
                 </a>
               </li>
             </ul>
-            <div className="flex items-center space-x-1 lg:space-x-3">
-              <button className="btn btn-outline btn-primary rounded-full text-md btn-sm py-2 px-7">
-                Connexion
-              </button>
-              <button className="btn btn-primary rounded-full text-md btn-sm py-2 px-7">
-                Contactez-nous
-              </button>
-            </div>
           </div>
         </div>
       </div>
