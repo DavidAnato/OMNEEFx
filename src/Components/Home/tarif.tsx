@@ -6,7 +6,7 @@ import bulletPoint from "../../assets/images/icones/puce2.png";
 
 const Tarif: React.FC = () => {
   return (
-    <div className="bg-gray-100 py-16">
+    <div className="bg-gray-100 py-16" id="tarifs">
       <div className="mx-auto container">
         <h2 className="text-center text-5xl font-bold mb-6">
           Accéder à l’offre VIP

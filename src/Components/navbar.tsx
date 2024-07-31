@@ -45,8 +45,8 @@ const Navbar: React.FC = () => {
                   </a>
                 </li>
                 <li>
-                  <a href="/tarifs" className="">
-                    Nos Tarifs
+                  <a href="#tarifs" className="">
+                    Nos tarifs
                   </a>
                 </li>
                 <li>
@@ -71,7 +71,7 @@ const Navbar: React.FC = () => {
               </li>
 
               <li>
-                <a href="/tarifs" className="">
+                <a href="#tarifs" className="">
                   Nos Tarifs
                 </a>
               </li>
