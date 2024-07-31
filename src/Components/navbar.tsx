@@ -59,16 +59,6 @@ const Navbar: React.FC = () => {
                     Notre Telegram Gratuit
                   </a>
                 </li>
-                <li>
-                  <div className="flex flex-col space-y-2 mt-2">
-                    <button className="btn btn-outline btn-primary rounded-full text-md btn-sm">
-                      Connexion
-                    </button>
-                    <button className="btn btn-primary rounded-full text-md btn-sm">
-                      Contactez-nous
-                    </button>
-                  </div>
-                </li>
               </ul>
             )}
           </div>
@@ -79,11 +69,7 @@ const Navbar: React.FC = () => {
                   Accueil
                 </a>
               </li>
-              <li>
-                <a href="/cours" className="">
-                  Cours
-                </a>
-              </li>
+
               <li>
                 <a href="/tarifs" className="">
                   Nos Tarifs
