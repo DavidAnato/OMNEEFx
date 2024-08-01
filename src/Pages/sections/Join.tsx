@@ -13,20 +13,20 @@ export const Join: React.FC = () => {
         }}
       >
         <div className="absolute inset-0 bg-black opacity-50 rounded-lg"></div>
-        <div className="relative z-10 text-center text-white xl:px-80 lg:px-40">
+        <div className="relative z-10 text-center text-white xl:px-48 lg:px-40">
           <h1 className="text-4xl md:text-6xl font-bold mb-4">
             Rejoignez-Nous
           </h1>
 
-          <div className="text-lg md:text-xl mb-8 px-8">
-            <p>
+          <div className="text-lg md:text-xl mb-8 px-4">
+            <p className="text-justify">
               Que vous soyez un débutant enthousiaste ou un trader chevronné en
               quête de nouvelles opportunités, OMNEE Fx est votre partenaire
               idéal pour atteindre vos objectifs financiers. Explorez nos offres
               de formation et découvrez comment nous pouvons vous aider à
               réaliser votre potentiel.
             </p>
-            <p>
+            <p className="text-justify mt-3">
               Pour plus d'informations, n'hésitez pas à NOUS CONTACTER. Nous
               serons ravis de vous accueillir dans notre académie et de vous
               accompagner sur le chemin du succès en trading.
