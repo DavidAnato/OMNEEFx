@@ -9,9 +9,8 @@ export const PourquoiChoisir: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-3">
         <div
           data-aos="fade-up"
-          data-aos-offset="200"
           data-aos-delay="50"
-          data-aos-duration="1000"
+          data-aos-duration="400"
           data-aos-easing="ease-in-out"
           className="max-w-sm rounded overflow-hidden shadow-lg"
         >
@@ -25,9 +24,8 @@ export const PourquoiChoisir: React.FC = () => {
         </div>
         <div
           data-aos="fade-up"
-          data-aos-offset="400"
-          data-aos-delay="50"
-          data-aos-duration="1000"
+          data-aos-delay="250"
+          data-aos-duration="400"
           data-aos-easing="ease-in-out"
           className="max-w-sm rounded overflow-hidden shadow-lg"
         >
@@ -41,9 +39,8 @@ export const PourquoiChoisir: React.FC = () => {
         </div>
         <div
           data-aos="fade-up"
-          data-aos-offset="600"
-          data-aos-delay="50"
-          data-aos-duration="1000"
+          data-aos-delay="450"
+          data-aos-duration="400"
           data-aos-easing="ease-in-out"
           className="max-w-sm rounded overflow-hidden shadow-lg"
         >
