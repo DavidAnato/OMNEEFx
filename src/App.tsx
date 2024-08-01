@@ -1,12 +1,11 @@
-import Home from "./Pages/home"
+import Home from "./Pages/home";
 
 function App() {
-
   return (
     <>
-    <Home></Home>
+      <Home></Home>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
