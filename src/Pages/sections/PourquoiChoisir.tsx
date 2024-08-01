@@ -5,7 +5,7 @@ import "aos/dist/aos.css";
 export const PourquoiChoisir: React.FC = () => {
   return (
     <div className="lg:px-48">
-      <h1 className="text-5xl text-center">Pourquoi choisir OMNEEFx ?</h1>
+      <h1 className="text-5xl text-center my-5">Pourquoi choisir OMNEEFx ?</h1>
       <div className="grid grid-cols-1 lg:grid-cols-3 space-x-4">
         <div
           data-aos="fade-up"
