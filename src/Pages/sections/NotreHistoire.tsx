@@ -1,5 +1,4 @@
 import React from "react";
-import AOS from "aos";
 import "aos/dist/aos.css";
 import { basename } from "../../constant";
 export const NotreHistoire: React.FC = () => {
@@ -68,5 +67,4 @@ export const NotreHistoire: React.FC = () => {
     </div>
   );
 };
-AOS.init();
 export default NotreHistoire;

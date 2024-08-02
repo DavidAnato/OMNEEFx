@@ -7,10 +7,10 @@ import Home from "./Pages/home.tsx";
 import { About } from "./Pages/About.tsx";
 import { basename } from "./constant.ts";
 
-const basePath = "/" + basename;
+const basePath = basename;
 const router = createBrowserRouter([
   {
-    path: basePath,
+    path: "/" + basePath,
     element: <Home />,
   },
 

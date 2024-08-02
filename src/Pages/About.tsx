@@ -37,7 +37,7 @@ export const About: React.FC = () => {
           </div>
           <div className="absolute bottom-0 right-0 w-1/3 none lg:block">
             <img
-              src={`/${basename}/hero.png`}
+              src={`${basename}/hero.png`}
               alt="Woman holding a mug"
               className="object-contain w-full h-full"
             />
@@ -78,7 +78,7 @@ export const About: React.FC = () => {
           </div>
           <div>
             <img
-              src={`/${basename}/about.png`}
+              src={`${basename}/about.png`}
               alt="Woman holding a mug"
               className="object-contain w-full h-full"
             />
@@ -86,7 +86,7 @@ export const About: React.FC = () => {
         </div>
         <div
           className="lg:px-40 py-28 w-full grid grid-cols-1 lg:grid-cols-2 bg-no-repeat bg-cover space-x-16 relative lg:mb-40"
-          style={{ backgroundImage: `url('/${basename}/container.png')` }}
+          style={{ backgroundImage: `url('${basename}/container.png')` }}
         >
           <div className="space-y-8">
             <h1 className="text-5xl font-bold text-white">
@@ -147,7 +147,7 @@ export const About: React.FC = () => {
           </div>
           <div className="lg:absolute lg:-bottom-40 lg:right-20">
             <img
-              src={`/${basename}/offre.png`}
+              src={`${basename}/offre.png`}
               alt="Woman holding a mug"
               className="object-contain w-full"
             />
@@ -156,7 +156,7 @@ export const About: React.FC = () => {
         <div className="lg:px-40 lg:py-28 w-full grid grid-cols-1 lg:grid-cols-2 space-x-16">
           <div>
             <img
-              src={`/${basename}/choisir.png`}
+              src={`${basename}/choisir.png`}
               alt="Woman holding a mug"
               className="object-contain w-full h-full"
             />
@@ -164,7 +164,7 @@ export const About: React.FC = () => {
           <div>
             <div className="space-y-8">
               <div className="text-gray-900 font-bold text-4xl mb-4 flex items-center">
-                Pourquoi Choisir OMNEE Fx ?
+                Pourquoi Choisir OMNEE Fx ?
               </div>
               <div className="space-y-5">
                 <div className="flex items-center">

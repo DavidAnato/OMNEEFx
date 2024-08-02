@@ -1,5 +1,4 @@
 import React from "react";
-import AOS from "aos";
 import "aos/dist/aos.css";
 
 export const PourquoiChoisir: React.FC = () => {
@@ -56,5 +55,4 @@ export const PourquoiChoisir: React.FC = () => {
     </div>
   );
 };
-AOS.init();
 export default PourquoiChoisir;

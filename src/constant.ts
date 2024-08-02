@@ -1,1 +1,1 @@
-export const basename = "OMNEEFx";
+export const basename = "";

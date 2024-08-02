@@ -1,6 +1,5 @@
 import React from "react";
 import platinumIcon from "../../../assets/images/icones/platinum-icon.png";
-import silverIcon from "../../../assets/images/icones/silver-icon.png";
 import bulletPoint from "../../../assets/images/icones/puce2.png";
 
 export const Platinum: React.FC = () => {
