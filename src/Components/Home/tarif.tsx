@@ -20,7 +20,7 @@ const Tarif: React.FC = () => {
     <div className="bg-gray-100 py-16" id="tarifs">
       <div className="mx-auto container">
         <h2 className="text-center text-5xl font-bold mb-6">
-          Accéder à l’offre VIP
+          Découvrez nos tarifs
         </h2>
         <p className="text-center text-xl mb-12 lg:px-80">
           Des tarifs compétitifs pour des formations de qualité, adaptées à tous

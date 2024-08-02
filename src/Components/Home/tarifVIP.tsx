@@ -6,8 +6,7 @@ const TarifVIP: React.FC = () => {
   return (
     <div className="mt-32">
       <h1 className="text-4xl font-bold text-center mb-8">
-        Découvrez les Tarifs <br />
-        OMNEE VIP
+        Accéder à l'offre VIP
       </h1>
       <div className="container mx-auto flex flex-col lg:flex-row items-center gap-8 rounded-lg bg-blue-100 min-h-[600px]">
         <div className="flex-1 ">

@@ -18,7 +18,7 @@ const Hero: React.FC = () => {
                 <span className="text-sm p-1 px-3 bg-secondary font-bold">Bienvenue chez OMNEEFx</span>
                 <h1 className="text-[60px] leading-none font-bold mb-4 mt-8">Commencez <br /> votre excellence <br /> en trading !</h1>
                 <p className="text-sm mb-6">Bienvenue chez OMNEEFx, l'académie où commence votre <br /> parcours vers l’excellence en trading.</p>
-                <a href="https://t.me/blaazofficiel" target="_blank" className="btn border-0 text-black bg-white rounded-full text-[18px] px-[45px] hover:bg-gray-100">
+                <a href="https://t.me/+htTXLAwR-085ZjNk" target="_blank" className="btn border-0 text-black bg-white rounded-full text-[18px] px-[45px] hover:bg-gray-100">
                     Rejoignez notre télégram gratuit
                 </a>
             </div>
