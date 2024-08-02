@@ -18,7 +18,11 @@ export const NotreHistoire: React.FC = () => {
       >
         <div
           className="w-full lg:w-1/2 flex-none"
-          style={{ display: "flex", alignItems: "center", justifyContent: "center" }}
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
         >
           <img
             src={`/${basename}/presentation.png`}
@@ -29,25 +33,40 @@ export const NotreHistoire: React.FC = () => {
         <div className="p-8 flex-1 flex flex-col justify-between">
           <div className="mb-6">
             <div className="text-gray-900 font-bold text-5xl mb-4 flex items-center">
-              <i className="fas fa-eye mr-2 text-4xl text-blue-500"></i>Notre Vision
+              <i className="fas fa-eye mr-2 text-4xl text-blue-500"></i>Notre
+              Vision
             </div>
             <p className="text-gray-700 text-lg leading-relaxed">
-              Fondée par <span className="font-bold">Dr Lawal ASSANI</span>, OMNEE Fx est née d'une passion profonde pour le trading et d'un désir de partager cette passion avec le monde. Depuis 2023, date à laquelle ce dernier a commencé à naviguer les marchés boursiers après l'obtention de son diplôme, notre académie s'est engagée à fournir une formation de haute qualité. Avec une approche axée sur la pratique et l'apprentissage continu, nous avons déjà aidé de nombreux traders à atteindre leurs objectifs et à dépasser leurs attentes.
+              Fondée par <span className="font-bold">Dr Lawal ASSANI</span>,
+              OMNEE Fx est née d'une passion profonde pour le trading et d'un
+              désir de partager cette passion avec le monde. Depuis 2023, date à
+              laquelle ce dernier a commencé à naviguer les marchés boursiers
+              après l'obtention de son diplôme, notre académie s'est engagée à
+              fournir une formation de haute qualité. Avec une approche axée sur
+              la pratique et l'apprentissage continu, nous avons déjà aidé de
+              nombreux traders à atteindre leurs objectifs et à dépasser leurs
+              attentes.
             </p>
           </div>
           <div className="mb-6">
             <div className="text-gray-900 font-bold text-5xl mb-4 flex items-center">
-              <i className="fas fa-history mr-2 text-4xl text-green-500"></i>Notre Histoire
+              <i className="fas fa-history mr-2 text-4xl text-green-500"></i>
+              Notre Histoire
             </div>
             <p className="text-gray-700 text-lg leading-relaxed">
-              Chez OMNEE Fx, notre mission est de transformer des novices en traders compétents et confiants. Nous croyons fermement que le succès en trading ne repose pas uniquement sur les stratégies et les outils, mais aussi sur une solide compréhension psychologique et une formation continue. Nous nous engageons à offrir une éducation complète, pertinente et adaptée à chaque étape de votre parcours de trader.
+              Chez OMNEE Fx, notre mission est de transformer des novices en
+              traders compétents et confiants. Nous croyons fermement que le
+              succès en trading ne repose pas uniquement sur les stratégies et
+              les outils, mais aussi sur une solide compréhension psychologique
+              et une formation continue. Nous nous engageons à offrir une
+              éducation complète, pertinente et adaptée à chaque étape de votre
+              parcours de trader.
             </p>
           </div>
         </div>
       </div>
     </div>
   );
-  
 };
 AOS.init();
 export default NotreHistoire;
