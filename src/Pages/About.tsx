@@ -1,6 +1,5 @@
 import React from "react";
 import Navbar from "../Components/navbar";
-import { basename } from "../constant";
 import Footer from "../Components/footer";
 import Join from "./sections/Join";
 import Symbol from "../assets/images/Symbol.svg";
@@ -27,7 +26,7 @@ export const About: React.FC = () => {
                 </li>
                 <span className="mx-2 text-gray-400">/</span>
                 <li aria-current="page">
-                  <div className="flex items-center">apropos</div>
+                  <div className="flex items-center">A propos</div>
                 </li>
               </ol>
             </nav>

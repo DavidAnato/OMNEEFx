@@ -73,7 +73,7 @@ const TarifVIP: React.FC = () => {
             <div className="mt-6 text-center">
               <div className="flex flex-col items-center w-full">
                 <a
-                  href="mailto:omneefx@gmail.com"
+                  href="/contactus"
                   className="btn btn-primary rounded-full w-full"
                 >
                   Ça m’intéresse
