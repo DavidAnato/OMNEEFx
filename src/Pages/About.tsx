@@ -5,6 +5,11 @@ import Footer from "../Components/footer";
 import Join from "./sections/Join";
 import Symbol from "../assets/images/Symbol.svg";
 import Symbol2 from "../assets/images/Symbol 2.svg";
+import heroImg from "../assets/images/hero.png";
+import aboutImg from "../assets/images/about.png";
+import choisirImg from "../assets/images/choisir.png";
+import offreImg from "../assets/images/offre.png";
+import containerImg from "../assets/images/container.png";
 export const About: React.FC = () => {
   return (
     <div className="bg-white">
@@ -37,7 +42,7 @@ export const About: React.FC = () => {
           </div>
           <div className="absolute bottom-0 right-0 w-1/3 none lg:block">
             <img
-              src={`${basename}/hero.png`}
+              src={heroImg}
               alt="Woman holding a mug"
               className="object-contain w-full h-full"
             />
@@ -78,7 +83,7 @@ export const About: React.FC = () => {
           </div>
           <div>
             <img
-              src={`${basename}/about.png`}
+              src={aboutImg}
               alt="Woman holding a mug"
               className="object-contain w-full h-full"
             />
@@ -86,7 +91,7 @@ export const About: React.FC = () => {
         </div>
         <div
           className="lg:px-40 py-28 w-full grid grid-cols-1 lg:grid-cols-2 bg-no-repeat bg-cover space-x-16 relative lg:mb-40"
-          style={{ backgroundImage: `url('${basename}/container.png')` }}
+          style={{ backgroundImage: `url('${containerImg}')` }}
         >
           <div className="space-y-8">
             <h1 className="text-5xl font-bold text-white">
@@ -147,7 +152,7 @@ export const About: React.FC = () => {
           </div>
           <div className="lg:absolute lg:-bottom-40 lg:right-20">
             <img
-              src={`${basename}/offre.png`}
+              src={offreImg}
               alt="Woman holding a mug"
               className="object-contain w-full"
             />
@@ -156,7 +161,7 @@ export const About: React.FC = () => {
         <div className="lg:px-40 lg:py-28 w-full grid grid-cols-1 lg:grid-cols-2 space-x-16">
           <div>
             <img
-              src={`${basename}/choisir.png`}
+              src={choisirImg}
               alt="Woman holding a mug"
               className="object-contain w-full h-full"
             />
