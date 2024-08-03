@@ -6,7 +6,7 @@ import Symbol from "../assets/images/Symbol.svg";
 import Symbol2 from "../assets/images/Symbol 2.svg";
 import heroImg from "../assets/images/hero.png";
 import aboutImg from "../assets/images/about.png";
-import choisirImg from "../assets/images/choisir.png";
+import choisirImg from "../assets/images/black-woman-thumbs-up.png";
 import offreImg from "../assets/images/offre.png";
 import containerImg from "../assets/images/container.png";
 export const About: React.FC = () => {
@@ -162,7 +162,8 @@ export const About: React.FC = () => {
             <img
               src={choisirImg}
               alt="Woman holding a mug"
-              className="object-contain w-full h-full"
+              className="object-contain w-full h-full rounded"
+              style={{ boxShadow: "-30px -30px 0px 0px #363795" }}
             />
           </div>
           <div>

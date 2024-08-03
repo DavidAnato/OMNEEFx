@@ -16,7 +16,7 @@ const TradingSuccess: React.FC = () => {
         <h2 className="text-3xl font-bold">
           Nous croyons que la réussite en trading repose sur
         </h2>
-        <ul className="mt-4 list-none">
+        <ul className="mt-4 list-none text-justify">
           <li className="mb-2 flex items-start mt-4">
             <img
               src={bulletPoint}

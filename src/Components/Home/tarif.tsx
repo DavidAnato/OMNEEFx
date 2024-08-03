@@ -17,7 +17,7 @@ const Tarif: React.FC = () => {
   const onCloseModal = () => setOpen(false);
 
   return (
-    <div className="bg-gray-100 py-16" id="tarifs">
+    <div className="bg-gray-100 py-16 " id="tarifs">
       <div className="mx-auto container">
         <h2 className="text-center text-5xl font-bold mb-6">
           Découvrez nos tarifs

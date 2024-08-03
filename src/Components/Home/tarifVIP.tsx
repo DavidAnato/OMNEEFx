@@ -19,13 +19,12 @@ const TarifVIP: React.FC = () => {
             </h2>
             <div className="text-center mt-3 mb-5">
               <p className="text-center text-6xl font-bold text-secondary pb-0">
-                {" "}
-                <span className="text-xl align-top">$</span>150 <br />{" "}
+                <span className="text-xl align-top">$</span>150
+              <span className="text-black  text-2xl font-bold">/an</span>
               </p>
-              <span className="text-black  text-xl font-bold">/ans</span>
             </div>
 
-            <ul className="list-none text-md">
+            <ul className="list-none text-md text-justify">
               <li className="mb-2 flex items-start">
                 <img
                   src={bulletPoint}
