@@ -29,11 +29,10 @@ const TarifVIP: React.FC = () => {
                 <img
                   src={bulletPoint}
                   alt="Bullet point"
-                  className="mr-2 w-4 h-4 mt-1"
+                  className="mr-2 w-4 h-4 mt-1 pr-[2px]"
                 />
                 <span className="text-primary">
-                  <b>Avoir une bonne base en trading : </b> Pour comprendre les
-                  analyses que nous envoyons.
+                  <b>Accès à une Communauté Exclusive</b>
                 </span>
               </li>
               <li className="mb-2 flex items-start">
@@ -43,29 +42,27 @@ const TarifVIP: React.FC = () => {
                   className="mr-2 w-4 h-4 mt-1 pr-[2px]"
                 />
                 <span className="text-primary">
-                  <b>Maitriser l'analyse technique & Plateformes de Trading.</b>
+                  <b>Partage de Setups à Forte Probabilité</b>
                 </span>
               </li>
               <li className="mb-2 flex items-start">
                 <img
                   src={bulletPoint}
                   alt="Bullet point"
-                  className="mr-2 w-4 h-4 mt-1"
+                  className="mr-2 w-4 h-4 mt-1 pr-[2px]"
                 />
                 <span className="text-primary">
-                  <b>Avoir un bon money management : </b>Important pour protéger
-                  son capital.
+                  <b>Ressources et Outils Exclusifs</b>
                 </span>
               </li>
               <li className="mb-2 flex items-start">
                 <img
                   src={bulletPoint}
                   alt="Bullet point"
-                  className="mr-2 w-4 h-4 mt-1"
+                  className="mr-2 w-4 h-4 mt-1 pr-[2px]"
                 />
                 <span className="text-primary">
-                  <b>Avoir une bonne psychologie : </b>Important pour ne pas
-                  faire n'importe quoi sur les marchés.
+                  <b>Mises à Jour et Stratégies Exclusives</b>
                 </span>
               </li>
             </ul>

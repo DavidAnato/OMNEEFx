@@ -70,7 +70,7 @@ const Footer: React.FC = () => {
           </div>
         </div>
       </div>
-      <div className="text-center bg-secondary py-4 text-white">
+      <div className="text-center bg-[#991B1E] py-4 text-white">
         <p>Copyright 2024 © OMNEEFx</p>
       </div>
     </footer>

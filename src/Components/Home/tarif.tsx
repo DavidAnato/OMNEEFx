@@ -37,7 +37,7 @@ const Tarif: React.FC = () => {
                   className="w-14 h-14"
                 />
                 <div>
-                  <span className="bg-secondary text-white py-1 px-2 rounded uppercase">
+                  <span className="bg-[#991B1E] text-white py-1 px-2 rounded uppercase">
                     Populaire
                   </span>
                 </div>
@@ -68,7 +68,7 @@ const Tarif: React.FC = () => {
                   </span>
                 </li>
               </ul>
-              <p className="text-center text-6xl font-bold text-secondary mt-3 mb-5">
+              <p className="text-center text-6xl font-bold text-[#991B1E] mt-3 mb-5">
                 {" "}
                 <span className="text-xl align-top">$</span>500
               </p>
